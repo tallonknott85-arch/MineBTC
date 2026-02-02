@@ -1,0 +1,2 @@
+# MineBTC
+Btc pool miner
